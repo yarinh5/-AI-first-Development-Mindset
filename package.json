@@ -1,0 +1,28 @@
+{
+  "name": "ai-first-dev-assistant",
+  "private": true,
+  "version": "0.1.0",
+  "description": "AI-First Dev Assistant – בוט לפיתוח קוד: בדיקות, כתיבת קוד, Code Review",
+  "workspaces": [
+    "server",
+    "web",
+    "cli"
+  ],
+  "scripts": {
+    "setup": "powershell -ExecutionPolicy Bypass -File scripts/setup.ps1",
+    "dev": "concurrently \"npm:dev:server\" \"npm:dev:web\"",
+    "dev:server": "npm --prefix server run dev",
+    "dev:web": "npm --prefix web run dev",
+    "build": "npm -ws run build",
+    "lint": "eslint ."
+  },
+  "devDependencies": {
+    "@typescript-eslint/eslint-plugin": "^8.12.1",
+    "@typescript-eslint/parser": "^8.12.1",
+    "concurrently": "^8.2.2",
+    "eslint": "^8.57.1",
+    "eslint-config-google": "^0.14.0"
+  }
+}
+
+

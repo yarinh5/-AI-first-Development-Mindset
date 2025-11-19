@@ -1,0 +1,23 @@
+{
+  "name": "ai-dev-assistant-cli",
+  "version": "0.1.0",
+  "private": true,
+  "bin": {
+    "ai-dev": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "commander": "^12.1.0",
+    "dotenv": "^16.4.5",
+    "openai": "^4.67.3"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.30",
+    "typescript": "^5.6.3"
+  }
+}
+
+
